@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Career Assessment</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .hidden { display: none; }
+        .fade-in { animation: fadeIn 0.5s; }
+        @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+        .section-title { margin: 20px 0 10px; color: #555; font-size: 0.9rem; text-transform: uppercase; border-bottom: 2px solid #eee; }
+    </style>
+</head>
+<body>
+    <div class="container fade-in">
+        <h2>🚀 Career Navigator</h2>
+        
+        <div class="section-title">Step 1: Background</div>
+        <div class="form-group">
+            <label>1. Education Level:</label>
+            <select id="eduLevel">
+                <option value="" selected disabled>-- Select --</option>
+                <option value="undergrad">Undergraduate</option>
+                <option value="postgrad">Postgraduate</option>
+                <option value="diploma">Diploma</option>
+            </select>
+        </div>
+        <div class="form-group">
+            <label>2. Year of Study:</label>
+            <select id="year">
+                <option value="" selected disabled>-- Select --</option>
+                <option value="1">1st Year</option>
+                <option value="2">2nd Year</option>
+                <option value="3">3rd Year</option>
+                <option value="4">4th Year</option>
+            </select>
+        </div>
+
+        <div class="section-title">Step 2: Skills & Interests</div>
+        <div class="form-group">
+            <label>3. How would you rate your Tech Knowledge?</label>
+            <select id="knowledgeLevel" onchange="toggleQuestions()">
+                <option value="" selected disabled>-- Select --</option>
+                <option value="beginner">I'm exploring (No specific tech skills yet)</option>
+                <option value="advanced">I know my tech stack (Java/Python/etc.)</option>
+            </select>
+        </div>
+
+        <div id="beginner-section" class="hidden">
+            <div class="form-group">
+                <label>4. What problems do you enjoy solving?</label>
+                <select id="solveStyle">
+                    <option value="" selected disabled>-- Select --</option>
+                    <option value="logic">Logic Puzzles (finding the 'Why')</option>
+                    <option value="visual">Visual & Design (making things look good)</option>
+                    <option value="build">Building & Fixing (how things work)</option>
+                    <option value="people">Strategy & People (leading)</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label>5. Dream Project?</label>
+                <select id="projectInterest">
+                    <option value="" selected disabled>-- Select --</option>
+                    <option value="app">Mobile App or Game</option>
+                    <option value="robot">Robot or Drone</option>
+                    <option value="money">Stock Market Analyzer</option>
+                    <option value="security">Cracking a Secret Code</option>
+                </select>
+            </div>
+        </div>
+
+        <div id="advanced-section" class="hidden">
+            <div class="form-group">
+                <label>4. Preferred Domain:</label>
+                <select id="domain">
+                    <option value="" selected disabled>-- Select --</option>
+                    <option value="ai">Artificial Intelligence</option>
+                    <option value="data">Data Science</option>
+                    <option value="web">Web Development</option>
+                    <option value="security">Cybersecurity</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label>5. Core Strength:</label>
+                <select id="coreSkill">
+                    <option value="" selected disabled>-- Select --</option>
+                    <option value="python">Python / R</option>
+                    <option value="js">JavaScript / React</option>
+                    <option value="java">Java / C++</option>
+                    <option value="network">Networks / Linux</option>
+                </select>
+            </div>
+        </div>
+
+        <div class="form-group">
+            <label>6. Preferred Work Environment:</label>
+            <select id="vibe">
+                <option value="" selected disabled>-- Select --</option>
+                <option value="creative">Creative & Fast (Startup)</option>
+                <option value="structured">Structured & Stable (Corporate)</option>
+                <option value="deep">Deep Focus (Research Lab)</option>
+            </select>
+        </div>
+
+        <button onclick="runAnalysis()">Find My Career Path ➡️</button>
+    </div>
+
+    <script src="data.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CS Career Navigator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body style="background-color: #f4f7f6; display: flex; align-items: center; justify-content: center; height: 100vh; margin: 0;">
+
+    <div class="container fade-in" style="max-width: 450px; text-align: center; padding: 40px; box-shadow: 0 10px 25px rgba(0,0,0,0.1); border-radius: 12px; background: white;">
+        
+        <div style="margin-bottom: 30px;">
+            <div style="font-size: 3rem; margin-bottom: 10px;">💻</div>
+            <h1 style="color: #333; margin: 0; font-size: 1.8rem;">CS Career Navigator</h1>
+            <p style="color: #777; font-size: 0.95rem; margin-top: 10px;">
+                Discover the specific tech role that matches your personality and skills.
+            </p>
+        </div>
+
+        <div style="text-align: left;">
+            <label style="font-weight: bold; color: #555; display: block; margin-bottom: 5px;">Full Name</label>
+            <input type="text" id="username" placeholder="e.g. Alex Smith" 
+                   style="width: 100%; padding: 12px; border: 1px solid #ddd; border-radius: 6px; font-size: 1rem; margin-bottom: 20px; box-sizing: border-box;">
+
+            <label style="font-weight: bold; color: #555; display: block; margin-bottom: 5px;">Email Address</label>
+            <input type="email" id="userEmail" placeholder="e.g. alex@example.com" 
+                   style="width: 100%; padding: 12px; border: 1px solid #ddd; border-radius: 6px; font-size: 1rem; margin-bottom: 25px; box-sizing: border-box;">
+        </div>
+
+        <button onclick="registerUser()" style="width: 100%; padding: 14px; font-size: 1.1rem; background-color: #007bff; color: white; border: none; border-radius: 6px; cursor: pointer; transition: background 0.3s;">
+            Begin Assessment ➡️
+        </button>
+
+        <p style="font-size: 0.8rem; color: #aaa; margin-top: 20px;">
+            🔒 Your data is private. We use this to personalize your report.
+        </p>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
